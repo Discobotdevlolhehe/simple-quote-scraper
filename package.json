@@ -1,0 +1,11 @@
+{
+  "name": "quotes-scraper",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js scraper for quotes.toscrape.com (no headless browser, minimal RAM usage)",
+  "main": "source/scraper.js",
+  "scripts": {
+    "start": "node source/scraper.js"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}
